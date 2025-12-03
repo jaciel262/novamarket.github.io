@@ -1,0 +1,93 @@
+[
+    {
+        "id": 1,
+        "name": "Coj\u00edn Boho",
+        "price": 24.9,
+        "img": "Cojin.JPG",
+        "desc": "Coj\u00edn decorativo con texturas artesanales."
+    },
+    {
+        "id": 2,
+        "name": "L\u00e1mpara de Mesa",
+        "price": 58,
+        "img": "Lampara.JPG",
+        "desc": "L\u00e1mpara con pantalla de lino para ambiente c\u00e1lido."
+    },
+    {
+        "id": 3,
+        "name": "Jarr\u00f3n Cer\u00e1mico",
+        "price": 34.5,
+        "img": "jarron.JPG",
+        "desc": "Jarr\u00f3n esmaltado, ideal para flores secas."
+    },
+    {
+        "id": 4,
+        "name": "Manta Tejida",
+        "price": 45,
+        "img": "Manta tejida.JPG",
+        "desc": "Manta suave para sof\u00e1s y sillones."
+    },
+    {
+        "id": 5,
+        "name": "Alfombra Peque\u00f1a",
+        "price": 72,
+        "img": "Alfombra.JPG",
+        "desc": "Alfombra chingona"
+    },
+    {
+        "id": 6,
+        "name": "Coj\u00edn de Terciopelo Azul",
+        "price": 29.9,
+        "img": "cojin de terciopelo azul.jpg",
+        "desc": "Coj\u00edn suave de terciopelo azul, ideal para sof\u00e1s."
+    },
+    {
+        "id": 7,
+        "name": "Porta Velas de Cer\u00e1mica de fantasma",
+        "price": 15.5,
+        "img": "porta velas de ceramica.jpg",
+        "desc": "Elegante porta velas de cer\u00e1mica para decoraci\u00f3n de halloween."
+    },
+    {
+        "id": 8,
+        "name": "L\u00e1mpara de Mesa Vintage",
+        "price": 65,
+        "img": "lampara de mesa Vintage.jpg",
+        "desc": "L\u00e1mpara de mesa estilo vintage, con pantalla de tela."
+    },
+    {
+        "id": 9,
+        "name": "Alfombra Redonda de Algod\u00f3n",
+        "price": 85,
+        "img": "alfombra redonda de algodon.jpg",
+        "desc": "Alfombra redonda tejida en algod\u00f3n, perfecta para sala."
+    },
+    {
+        "id": 10,
+        "name": "Jarr\u00f3n de Vidrio Transparente",
+        "price": 38,
+        "img": "jarron de vidrio transparente.jpg",
+        "desc": "Jarr\u00f3n moderno de vidrio transparente, elegante y minimalista."
+    },
+    {
+        "id": 11,
+        "name": "Manta de Lana Tejida",
+        "price": 55,
+        "img": "manta de lana tejida.jpg",
+        "desc": "Manta c\u00e1lida de lana tejida para sof\u00e1s y camas."
+    },
+    {
+        "id": 12,
+        "name": "Coj\u00edn Bordado Bohemio",
+        "price": 32,
+        "img": "cojin bordado bohemio.jpg",
+        "desc": "Coj\u00edn con bordado bohemio, ideal para decoraci\u00f3n art\u00edstica."
+    },
+    {
+        "id": 13,
+        "name": "L\u00e1mpara Colgante de Madera",
+        "price": 75,
+        "img": "lampara colgante de madera.jpg",
+        "desc": "L\u00e1mpara colgante de madera, perfecta para comedor o sala."
+    }
+]
